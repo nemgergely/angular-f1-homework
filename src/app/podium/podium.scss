@@ -1,0 +1,22 @@
+div {
+    width: fit-content;
+    position: relative;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: larger;
+}
+
+ol li {
+    margin: 0px;
+    padding: 5px;
+}
+
+button {
+    display: block;
+    margin: auto;
+    padding: 10px;
+    background-color: rgb(91, 60, 12);
+    color: rgb(241, 181, 71);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    cursor: pointer;
+}

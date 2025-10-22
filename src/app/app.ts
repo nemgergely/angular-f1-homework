@@ -1,12 +1,16 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { Podium } from "./podium/podium";
+import { ResultTable } from './result-table/result-table';
+import { results } from './results';
+import { NgIf } from "../../node_modules/@angular/common";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [ResultTable, Podium, NgIf],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('angular-f1-homework');
+  results = results;
+  selectedRowIndex?: number = undefined;
 }

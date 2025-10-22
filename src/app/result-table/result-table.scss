@@ -1,0 +1,37 @@
+table {
+    width: 80%;
+    position: relative;
+    margin: auto;
+}
+
+thead {
+    text-align: left
+}
+
+tbody tr {
+    transition: transform .2s;
+}
+
+tbody tr:hover {
+    transform: scale(1.10);
+    cursor: pointer;
+}
+
+th, td {
+   padding: 5px;
+}
+
+.odd {
+    background-color: rgb(91, 60, 12);
+    color: rgb(241, 181, 71);
+}
+
+.even {
+    background-color: rgb(241, 181, 71);
+    color: rgb(91, 60, 12);
+}
+
+.selected {
+    font-weight: bold;
+    color: #ff0000;
+}
